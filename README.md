@@ -16,8 +16,8 @@ The insights inform a marketing strategy aimed at converting casual riders into 
 
 These files are uploaded to the main branch.
 
-- `Divvy_Trips_2019_Q1.zip` - CSV file containing rideshare data from Q1 2019
-- `Divvy_Trips_2020_Q1.zip` - CSV file containing rideshare data from Q1 2020
+- `Divvy_Trips_2019_Q1.zip` - zip containing CSV file containing rideshare data from Q1 2019
+- `Divvy_Trips_2020_Q1.zip` - zip containing CSV file containing rideshare data from Q1 2020
 
 These files are uploaded to the source branch.
 

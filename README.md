@@ -10,11 +10,16 @@ I analyzed historical bike-share data from **Cyclistic**, a fictional Chicago-ba
 The insights inform a marketing strategy aimed at converting casual riders into annual members.
 
 ## Files in This Repository
-- `08_22_2025_coursera_r_markdown.Rmd` — R Markdown source file containing the full analysis  
-- `08_22_2025_coursera_r_markdown.html` — Rendered HTML report from the R Markdown file  
-- `Case Study 1_How does a bike-share navigate speedy success.pdf` — case study instructions PDF  
+- `08_22_2025_coursera_r_markdown.Rmd` - R Markdown source file containing the full analysis  
+- `08_22_2025_coursera_r_markdown.html` - Rendered HTML report from the R Markdown file  
+- `Case Study 1_How does a bike-share navigate speedy success.pdf` - case study instructions PDF  
 
-Files are uploaded to the main branch in the following order: **Rmd → HTML → PDF**.
+These files are uploaded to the main branch.
+
+- `Divvy_Trips_2019_Q1.zip` - CSV file containing rideshare data from Q1 2019
+- `Divvy_Trips_2020_Q1.zip` - CSV file containing rideshare data from Q1 2020
+
+These files are uploaded to the source branch.
 
 ## Data Sources
 Cyclistic trip data (fictionalized Divvy dataset provided for this case study):  
